@@ -1,0 +1,22 @@
+GoMeal — Run in VS Code
+
+1) Extract this ZIP
+2) Open folder in VS Code
+3) Terminal:
+   npm install
+   npm run dev
+4) Open: http://localhost:5173
+
+Demo login:
+  email: demo@gomeal.com
+  password: password123
+
+IMPORTANT:
+- Always use: npm run dev
+- Do NOT run only "vite" (API will break)
+
+Pages:
+  /           Home
+  /auth       Sign up / Sign in
+  /products   Products (after login)
+  /dashboard  Dashboard (after login)

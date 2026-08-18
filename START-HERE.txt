@@ -1,0 +1,42 @@
+========================================
+  GoMeal — VS Code me chalane ka tarika
+========================================
+
+ERROR FIX:
+Pehle "Unexpected token 'i', import sup..." is liye aata tha
+kyunke Vite /api files ko JS source ki tarah serve kar raha tha.
+Ab alag API server (port 3001) + Vite proxy se yeh fix ho gaya.
+
+STEPS (bilkul simple):
+
+1) ZIP extract karo
+2) VS Code me folder open karo
+3) Terminal kholo (Ctrl + `)
+4) Ye commands chalao:
+
+   npm install
+   npm run dev
+
+5) Browser me open karo:
+   http://localhost:5173
+
+Demo login:
+   email: demo@gomeal.com
+   password: password123
+
+IMPORTANT:
+- Sirf "npm run dev" use karo (ye API + website dono start karta hai)
+- Sirf "vite" ya "npm run dev:web" mat chalao warna API error aa sakti hai
+- .env file project root me honi chahiye (ZIP me included)
+
+Agar port busy ho:
+- API_PORT=3002 set karke server.mjs / .env me change karo
+- vite.config.ts proxy target bhi same port rakho
+
+Pages:
+- /           Home
+- /auth       Sign up / Sign in
+- /products   Products (login ke baad)
+- /dashboard  Dashboard (login ke baad)
+
+========================================
